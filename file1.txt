@@ -1,8 +1,0 @@
-this is a test file added initially
-
-*****************
-Now I have made my first change to this file
-*****************
-
-/////////adding feature 1 to the system/////////////
-jsfdsjfkj
