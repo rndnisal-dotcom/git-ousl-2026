@@ -4,3 +4,7 @@ this is the content of the file
 --------------------
 this is first change
 -------------------
+
+*******
+new feature has been added
+**********
